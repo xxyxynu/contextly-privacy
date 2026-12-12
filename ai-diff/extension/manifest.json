@@ -1,0 +1,60 @@
+{
+  "name": "AI Diff",
+  "description": "Catch unexpected AI edits. Check changed numbers, compare answers, review edits and keep versions locally.",
+  "version": "1.1.0",
+  "manifest_version": 3,
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "contextMenus"],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "AI Diff",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "app.html#settings",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": [
+        "adapters/chatgpt.js",
+        "vendor/diff.js",
+        "engine.js",
+        "audit.js",
+        "inline.js",
+        "integration.js"
+      ]
+    },
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": [
+        "adapters/claude.js",
+        "vendor/diff.js",
+        "engine.js",
+        "audit.js",
+        "inline.js",
+        "integration.js"
+      ]
+    },
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": [
+        "adapters/gemini.js",
+        "vendor/diff.js",
+        "engine.js",
+        "audit.js",
+        "inline.js",
+        "integration.js"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'"
+  }
+}

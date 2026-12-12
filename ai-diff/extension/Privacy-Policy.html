@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Diff | Privacy Policy</title>
+<style>
+:root{color-scheme:light dark}body{max-width:720px;padding:40px 24px;margin:auto;font:16px/1.7 system-ui,sans-serif}
+h1,h2{line-height:1.25;letter-spacing:-.03em}h1{font-size:36px;margin:12px 0}h2{font-size:21px;margin:32px 0 8px}p{margin:0 0 14px}small{opacity:.8}
+strong{color:#6046df}@media(prefers-color-scheme:dark){strong{color:#b8adff}}
+</style>
+</head>
+<body>
+<main>
+<strong>AI Diff</strong>
+<h1>Privacy Policy</h1>
+<small>Effective December 12, 2026 · Version 1.1.0</small>
+<h2>What runs locally</h2>
+<p>AI Diff compares text on your device. It has no user accounts, analytics, advertising, remote comparison service or AI API. The extension does not transmit your text, saved versions, links or preferences to its developer or third parties. It does not request your browsing history.</p>
+<h2>Page integration and selected text</h2>
+<p>On chatgpt.com, claude.ai and gemini.google.com, content scripts look for answer containers and indicators that generation is in progress. When you click Save Version or Compare saved, the extension extracts the chosen answer as plain text, along with the platform, page title and source URL. Compare previous reads the selected answer and the preceding rendered assistant reply. Both are processed locally. The inline reviewer can open the two answers in the full extension workspace or send the reviewed text to the save confirmation. Large comparisons open directly in the workspace. Disable individual integrations in Settings, or manage site access in Chrome.</p>
+<p>The context menu uses only the text you explicitly send using Set as Original Text or Set as Modified Text. It can work on other pages where Chrome allows selection menus. Clipboard writes occur when you use a copy command. Normal paste actions supply text to your input fields.</p>
+<h2>Storage and retention</h2>
+<p>Temporary comparisons, review decisions and the selected edit scope use page memory. Pattern checks for numbers, dates, monetary amounts, email addresses and links run on your device. Static HTML reports can include details flagged by these checks. Answer hand-offs and pending selections use Chrome's session storage until consumed, cleared or the session ends. Unused hand-offs may remain there for the session. Saving a version or importing a backup writes text and metadata to IndexedDB in the local browser profile. Metadata may include titles, version numbers, source URLs and page titles, timestamps, notes, protected ranges and a final-version marker. Preferences use local Chrome extension storage.</p>
+<p>Saved items remain until you delete them or their browser storage is removed. AI Diff does not offer cloud sync or additional encryption. A person with access to your browser profile may be able to read your data.</p>
+<h2>Exports and deletion</h2>
+<p>Exports are created locally. JSON backups contain the full saved document library in readable form. Exported comparisons can contain sensitive original and revised text. Keep these files private. You can remove versions in History, delete documents in Library, or choose Clear all local data in Settings to erase the extension's stored data and preferences. Downloaded files, clipboard contents and the original AI site conversations are separate and must be managed independently.</p>
+<h2>Questions</h2>
+<p>For questions about this build, contact the person who supplied your copy of AI Diff through the same channel you received it from.</p>
+</main>
+</body>
+</html>
